@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع {{ project_name }} - تم إنشاؤه بواسطة Project Template Generator">
+    <meta name="keywords" content="HTML, CSS, JavaScript, موقع ويب">
+    <meta name="author" content="{{ project_name }}">
+    
+    <title>{{ project_name }} - الصفحة الرئيسية</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>{{ project_name }}</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link">حول</a></li>
+                    <li><a href="#services" class="nav-link">الخدمات</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>مرحباً بك في {{ project_name }}</h1>
+                    <p>موقع ويب متطور تم إنشاؤه باستخدام HTML, CSS, و JavaScript</p>
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary">اكتشف المزيد</a>
+                        <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">حول {{ project_name }}</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>نحن فريق متخصص في تطوير مواقع الويب الحديثة والمتطورة. نقدم حلول تقنية مبتكرة تساعد عملائنا على تحقيق أهدافهم الرقمية.</p>
+                        <p>تم بناء هذا الموقع باستخدام أحدث التقنيات والمعايير العالمية لضمان الأداء الأمثل وتجربة مستخدم مميزة.</p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-card">
+                            <h3>تصميم متجاوب</h3>
+                            <p>يعمل بشكل مثالي على جميع الأجهزة والشاشات</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>أداء سريع</h3>
+                            <p>محسن للسرعة والأداء الفائق</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>سهولة الاستخدام</h3>
+                            <p>واجهة بسيطة وسهلة التنقل</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">خدماتنا</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">🌐</div>
+                        <h3>تطوير المواقع</h3>
+                        <p>تطوير مواقع ويب حديثة ومتجاوبة باستخدام أحدث التقنيات</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">📱</div>
+                        <h3>تطبيقات الجوال</h3>
+                        <p>تطوير تطبيقات جوال أصلية ومتقدمة لجميع المنصات</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🎨</div>
+                        <h3>التصميم</h3>
+                        <p>تصميم واجهات مستخدم جذابة وتجربة مستخدم مميزة</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">⚡</div>
+                        <h3>الاستشارات</h3>
+                        <p>استشارات تقنية متخصصة لتطوير استراتيجيتك الرقمية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>معلومات التواصل</h3>
+                        <div class="contact-item">
+                            <strong>البريد الإلكتروني:</strong>
+                            <span>info@{{ project_name|lower|replace(' ', '') }}.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>الهاتف:</strong>
+                            <span>+966 12 345 6789</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>العنوان:</strong>
+                            <span>الرياض، المملكة العربية السعودية</span>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="الاسم" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="الرسالة" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>{{ project_name }}</h3>
+                    <p>موقع ويب احترافي تم إنشاؤه باستخدام Project Template Generator.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">حول</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 {{ project_name }}. جميع الحقوق محفوظة.</p>
+                <p>تم إنشاؤه بواسطة Project Template Generator</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

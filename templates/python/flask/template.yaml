@@ -1,0 +1,52 @@
+assets: []
+components:
+  controller:
+    path: src/controllers/{{component_name|lower}}_controller.py
+    template: python/flask/components/controller.py
+  model:
+    path: src/models/{{component_name|lower}}.py
+    template: python/flask/components/model.py
+  view:
+    path: src/templates/{{component_name|lower}}.html
+    template: python/flask/components/view.html
+description: قالب flask لـ python
+name: python-flask
+post_tasks: []
+structure:
+  directories:
+  - src
+  - tests
+  - docs
+  - configs
+  - scripts
+  - data
+  - logs
+  - src/models
+  - src/views
+  - src/controllers
+  - src/templates
+  - src/static
+  - src/static/css
+  - src/static/js
+  - src/static/images
+  - migrations
+  files:
+  - path: requirements.txt
+    template: python/common/requirements.txt
+    type: template
+  - path: README.md
+    template: python/common/README.md
+    type: template
+  - path: .gitignore
+    template: python/common/gitignore
+    type: template
+  - content: '# {{ project_name }} Package'
+    path: src/__init__.py
+    type: content
+  - path: app.py
+    template: python/flask/app.py
+    type: template
+  - path: config.py
+    template: python/flask/config.py
+    type: template
+version: 1.0.0

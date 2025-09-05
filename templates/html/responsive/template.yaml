@@ -1,0 +1,39 @@
+name: "html-responsive"
+version: "1.0.0"
+description: "قالب شامل لمواقع HTML متجاوبة واحترافية"
+language: "html"
+framework: "responsive"
+
+structure:
+  directories:
+    - "css"
+    - "js"
+    - "images"
+    - "fonts"
+    - "assets"
+    - "assets/icons"
+    - "pages"
+    - "components"
+    - "docs"
+
+  files:
+    - path: "index.html"
+      template: "html/responsive/index.html"
+      type: "template"
+    
+    - path: "css/style.css"
+      template: "html/responsive/css/style.css"
+      type: "template"
+    
+    - path: "js/script.js"
+      template: "html/responsive/js/script.js"
+      type: "template"
+    
+    - path: "README.md"
+      template: "html/responsive/README.md"
+      type: "template"
+
+components:
+  page:
+    template: "html/responsive/components/page.html"
+    path: "pages/{{component_name|lower}}.html"

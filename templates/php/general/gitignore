@@ -1,0 +1,42 @@
+# Composer
+/vendor/
+composer.phar
+composer.lock
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+*.pid
+*.seed
+
+# Coverage
+coverage/
+.phpunit.result.cache
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Application specific
+config/local.php
+config/production.php
+.env
+.env.local
+
+# Cache
+cache/
+temp/
+
+# Build
+build/
+dist/

@@ -1,0 +1,34 @@
+name: "html-general"
+version: "1.0.0"
+description: "قالب HTML عام بسيط ونظيف"
+language: "html"
+framework: "general"
+
+structure:
+  directories:
+    - "css"
+    - "js"
+    - "images"
+    - "assets"
+
+  files:
+    - path: "index.html"
+      template: "html/general/index.html"
+      type: "template"
+    
+    - path: "css/style.css"
+      template: "html/general/css/style.css"
+      type: "template"
+      
+    - path: "js/script.js"
+      template: "html/general/js/script.js"
+      type: "template"
+    
+    - path: "README.md"
+      template: "html/general/README.md"
+      type: "template"
+
+components:
+  page:
+    template: "html/general/components/page.html"
+    path: "{{component_name|lower}}.html"

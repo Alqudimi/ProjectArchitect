@@ -1,0 +1,51 @@
+name: "javascript-react"
+version: "1.0.0"
+description: "قالب شامل لتطبيقات React الاحترافية"
+language: "javascript"
+framework: "react"
+
+structure:
+  directories:
+    - "src"
+    - "src/components"
+    - "src/pages"
+    - "src/hooks"
+    - "src/services"
+    - "src/utils"
+    - "src/contexts"
+    - "src/assets"
+    - "src/assets/images"
+    - "src/assets/styles"
+    - "public"
+    - "tests"
+    - "docs"
+
+  files:
+    - path: "package.json"
+      template: "javascript/react/package.json"
+      type: "template"
+    
+    - path: "src/App.js"
+      template: "javascript/react/src/App.js"
+      type: "template"
+    
+    - path: "src/index.js"
+      template: "javascript/react/src/index.js"
+      type: "template"
+    
+    - path: "public/index.html"
+      template: "javascript/react/public/index.html"
+      type: "template"
+    
+    - path: "README.md"
+      template: "javascript/react/README.md"
+      type: "template"
+
+components:
+  component:
+    template: "javascript/react/components/component.jsx"
+    path: "src/components/{{component_name|title}}.jsx"
+  
+  page:
+    template: "javascript/react/components/page.jsx"
+    path: "src/pages/{{component_name|title}}Page.jsx"

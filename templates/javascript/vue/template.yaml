@@ -1,0 +1,43 @@
+name: "javascript-vue"
+version: "1.0.0"
+description: "قالب شامل لتطبيقات Vue.js الاحترافية"
+language: "javascript"
+framework: "vue"
+
+structure:
+  directories:
+    - "src"
+    - "src/components"
+    - "src/views"
+    - "src/router"
+    - "src/store"
+    - "src/services"
+    - "src/utils"
+    - "src/assets"
+    - "src/assets/css"
+    - "src/assets/images"
+    - "public"
+    - "tests"
+    - "docs"
+
+  files:
+    - path: "package.json"
+      template: "javascript/vue/package.json"
+      type: "template"
+    
+    - path: "src/main.js"
+      template: "javascript/vue/src/main.js"
+      type: "template"
+    
+    - path: "src/App.vue"
+      template: "javascript/vue/src/App.vue"
+      type: "template"
+    
+    - path: "README.md"
+      template: "javascript/vue/README.md"
+      type: "template"
+
+components:
+  component:
+    template: "javascript/vue/components/component.vue"
+    path: "src/components/{{component_name|title}}.vue"

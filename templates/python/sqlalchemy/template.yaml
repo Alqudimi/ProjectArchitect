@@ -1,0 +1,75 @@
+name: "python-sqlalchemy"
+version: "1.0.0"
+description: "قالب شامل لمشاريع SQLAlchemy وقواعد البيانات"
+language: "python"
+framework: "sqlalchemy"
+
+structure:
+  directories:
+    - "src"
+    - "src/models"
+    - "src/database"
+    - "src/migrations"
+    - "src/utils"
+    - "src/services"
+    - "src/repositories"
+    - "config"
+    - "tests"
+    - "scripts"
+    - "docs"
+
+  files:
+    - path: "main.py"
+      template: "python/sqlalchemy/main.py"
+      type: "template"
+    
+    - path: "database.py"
+      template: "python/sqlalchemy/database.py"
+      type: "template"
+    
+    - path: "requirements.txt"
+      template: "python/sqlalchemy/requirements.txt"
+      type: "template"
+    
+    - path: "alembic.ini"
+      template: "python/sqlalchemy/alembic.ini"
+      type: "template"
+    
+    - path: "config/database.py"
+      template: "python/sqlalchemy/config/database.py"
+      type: "template"
+    
+    - path: "src/__init__.py"
+      content: "# {{ project_name }} SQLAlchemy Package\n__version__ = '1.0.0'\n"
+      type: "content"
+    
+    - path: ".env.example"
+      template: "python/sqlalchemy/env.example"
+      type: "template"
+    
+    - path: ".gitignore"
+      template: "python/common/gitignore"
+      type: "template"
+
+assets: []
+
+post_tasks:
+  - type: "gitinit"
+  - type: "create_venv"
+
+components:
+  model:
+    template: "python/sqlalchemy/components/model.py"
+    path: "src/models/{{component_name|lower}}.py"
+  
+  repository:
+    template: "python/sqlalchemy/components/repository.py"
+    path: "src/repositories/{{component_name|lower}}_repository.py"
+  
+  service:
+    template: "python/sqlalchemy/components/service.py"
+    path: "src/services/{{component_name|lower}}_service.py"
+  
+  migration:
+    template: "python/sqlalchemy/components/migration.py"
+    path: "src/migrations/{{component_name|lower}}_migration.py"

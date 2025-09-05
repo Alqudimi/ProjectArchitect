@@ -1,0 +1,10 @@
+# متطلبات test-complete-project
+# تم إنشاؤه باستخدام Project Template Generator
+
+# المكتبات الأساسية
+requests>=2.28.0
+python-dotenv>=0.20.0
+
+# أدوات التطوير
+pytest>=7.0.0
+black>=22.0.0

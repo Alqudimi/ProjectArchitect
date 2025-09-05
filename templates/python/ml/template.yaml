@@ -1,0 +1,83 @@
+name: "python-ml"
+version: "1.0.0" 
+description: "قالب شامل لمشاريع تعلم الآلة والذكاء الاصطناعي"
+language: "python"
+framework: "ml"
+
+structure:
+  directories:
+    - "src"
+    - "src/models"
+    - "src/data"
+    - "src/features"
+    - "src/preprocessing" 
+    - "src/training"
+    - "src/evaluation"
+    - "src/utils"
+    - "src/visualization"
+    - "notebooks"
+    - "data"
+    - "data/raw"
+    - "data/processed"
+    - "data/external"
+    - "models"
+    - "models/trained"
+    - "models/checkpoints"
+    - "reports"
+    - "reports/figures"
+    - "configs"
+    - "tests"
+    - "scripts"
+    - "docs"
+
+  files:
+    - path: "main.py"
+      template: "python/ml/main.py"
+      type: "template"
+    
+    - path: "train.py"
+      template: "python/ml/train.py"
+      type: "template"
+    
+    - path: "predict.py"
+      template: "python/ml/predict.py"
+      type: "template"
+    
+    - path: "requirements.txt"
+      template: "python/ml/requirements.txt"
+      type: "template"
+    
+    - path: "config.yaml"
+      template: "python/ml/config.yaml"
+      type: "template"
+    
+    - path: "README.md"
+      template: "python/ml/README.md"
+      type: "template"
+    
+    - path: ".gitignore"
+      template: "python/common/gitignore"
+      type: "template"
+    
+    - path: "src/__init__.py"
+      content: "# {{ project_name }} ML Package\n__version__ = '1.0.0'\n"
+      type: "content"
+
+assets: []
+
+post_tasks:
+  - type: "gitinit"
+  - type: "create_venv"
+
+components:
+  model:
+    template: "python/ml/components/model.py"
+    path: "src/models/{{component_name|lower}}_model.py"
+  
+  dataset:
+    template: "python/ml/components/dataset.py"
+    path: "src/data/{{component_name|lower}}_dataset.py"
+  
+  pipeline:
+    template: "python/ml/components/pipeline.py"
+    path: "src/preprocessing/{{component_name|lower}}_pipeline.py"

@@ -1,0 +1,70 @@
+name: "python-pytest"
+version: "1.0.0"
+description: "قالب شامل لمشاريع اختبار Python مع pytest"
+language: "python"
+framework: "pytest"
+
+structure:
+  directories:
+    - "src"
+    - "tests"
+    - "tests/unit"
+    - "tests/integration"
+    - "tests/e2e"
+    - "tests/fixtures"
+    - "tests/utils"
+    - "config"
+    - "docs"
+    - "scripts"
+
+  files:
+    - path: "main.py"
+      template: "python/pytest/main.py"
+      type: "template"
+    
+    - path: "run_tests.py"
+      template: "python/pytest/run_tests.py"
+      type: "template"
+    
+    - path: "requirements.txt"
+      template: "python/pytest/requirements.txt"
+      type: "template"
+    
+    - path: "pytest.ini"
+      template: "python/pytest/pytest.ini"
+      type: "template"
+    
+    - path: "conftest.py"
+      template: "python/pytest/conftest.py"
+      type: "template"
+    
+    - path: "src/__init__.py"
+      content: "# {{ project_name }} Testing Package\n__version__ = '1.0.0'\n"
+      type: "content"
+    
+    - path: "tests/__init__.py"
+      content: "# {{ project_name }} Tests\n"
+      type: "content"
+    
+    - path: ".gitignore"
+      template: "python/common/gitignore"
+      type: "template"
+
+assets: []
+
+post_tasks:
+  - type: "gitinit"
+  - type: "create_venv"
+
+components:
+  test:
+    template: "python/pytest/components/test.py"
+    path: "tests/{{component_name|lower}}/test_{{component_name|lower}}.py"
+  
+  fixture:
+    template: "python/pytest/components/fixture.py"
+    path: "tests/fixtures/{{component_name|lower}}_fixtures.py"
+  
+  mock:
+    template: "python/pytest/components/mock.py"
+    path: "tests/utils/{{component_name|lower}}_mocks.py"

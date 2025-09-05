@@ -1,0 +1,100 @@
+# متطلبات Project Template Generator الأساسية
+
+# مكتبات النظام الأساسية
+click>=8.1.0              # واجهة سطر الأوامر المتقدمة
+colorama>=0.4.6           # دعم الألوان في الطرفية
+rich>=13.0.0              # واجهة جميلة للطرفية
+tabulate>=0.9.0           # تنسيق الجداول
+
+# معالجة الملفات والقوالب
+jinja2>=3.1.0             # محرك القوالب
+pyyaml>=6.0               # معالجة ملفات YAML
+toml>=0.10.2              # معالجة ملفات TOML
+configparser>=5.3.0       # معالجة ملفات INI
+
+# إدارة الملفات والمسارات
+pathlib2>=2.3.7          # دعم محسن للمسارات
+gitpython>=3.1.0          # التكامل مع Git
+watchdog>=3.0.0           # مراقبة تغييرات الملفات
+
+# شبكات واتصالات
+requests>=2.28.0          # طلبات HTTP
+urllib3>=1.26.0           # دعم إضافي للشبكات
+
+# أدوات التطوير والاختبار
+pytest>=7.2.0            # إطار الاختبارات
+pytest-cov>=4.0.0        # تغطية الكود
+black>=22.10.0            # تنسيق الكود
+isort>=5.11.0             # ترتيب الاستيرادات
+
+# أمان والتشفير
+cryptography>=38.0.0      # التشفير والأمان
+keyring>=23.11.0          # إدارة المفاتيح
+
+# أدوات إضافية للتطوير
+tqdm>=4.64.0              # شريط التقدم
+psutil>=5.9.0             # معلومات النظام
+python-dateutil>=2.8.0   # معالجة التواريخ
+
+# دعم قواعد البيانات (اختياري)
+sqlalchemy>=1.4.0        # ORM لقواعد البيانات
+pymongo>=4.3.0           # MongoDB client
+
+# دعم واجهات الويب (للقوالب)
+flask>=2.2.0             # Flask framework
+fastapi>=0.88.0          # FastAPI framework
+uvicorn>=0.20.0          # ASGI server
+
+# أدوات إضافية للإنتاجية
+python-magic>=0.4.27     # تحديد نوع الملفات
+chardet>=5.1.0           # كشف ترميز النصوص
+black
+chardet
+click
+colorama
+gitpython
+isort
+jinja2
+pathlib2
+psutil
+pytest
+pytest-cov
+python-dateutil
+python-magic
+pyyaml
+requests
+rich
+tabulate
+toml
+tqdm
+urllib3
+watchdog
+black
+chardet
+click
+colorama
+configparser
+cryptography
+fastapi
+flask
+gitpython
+isort
+jinja2
+keyring
+pathlib2
+psutil
+pymongo
+pytest
+pytest-cov
+python-dateutil
+python-magic
+pyyaml
+requests
+rich
+sqlalchemy
+tabulate
+toml
+tqdm
+urllib3
+uvicorn
+watchdog

@@ -1,0 +1,1 @@
+# src/static/images package\n

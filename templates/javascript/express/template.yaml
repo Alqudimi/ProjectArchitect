@@ -1,0 +1,46 @@
+name: "javascript-express"
+version: "1.0.0"
+description: "قالب شامل لخوادم Express.js الاحترافية"
+language: "javascript"
+framework: "express"
+
+structure:
+  directories:
+    - "src"
+    - "src/controllers"
+    - "src/models"
+    - "src/routes" 
+    - "src/middleware"
+    - "src/services"
+    - "src/utils"
+    - "src/config"
+    - "tests"
+    - "public"
+    - "docs"
+    - "logs"
+
+  files:
+    - path: "server.js"
+      template: "javascript/express/server.js"
+      type: "template"
+    
+    - path: "app.js"
+      template: "javascript/express/app.js"
+      type: "template"
+    
+    - path: "package.json"
+      template: "javascript/express/package.json"
+      type: "template"
+    
+    - path: "README.md"
+      template: "javascript/express/README.md"
+      type: "template"
+
+components:
+  route:
+    template: "javascript/express/components/route.js"
+    path: "src/routes/{{component_name|lower}}.js"
+  
+  controller:
+    template: "javascript/express/components/controller.js"
+    path: "src/controllers/{{component_name|lower}}Controller.js"

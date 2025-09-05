@@ -1,0 +1,44 @@
+name: "python-data-mining"
+version: "1.0.0"
+description: "قالب شامل لمشاريع تنقيب البيانات والتحليل"
+language: "python"
+framework: "data-mining"
+
+structure:
+  directories:
+    - "src"
+    - "src/data_collection"
+    - "src/data_cleaning"
+    - "src/data_analysis"
+    - "src/data_mining"
+    - "src/visualization"
+    - "src/utils"
+    - "notebooks"
+    - "data"
+    - "data/raw"
+    - "data/processed"
+    - "data/cleaned"
+    - "reports"
+    - "reports/html"
+    - "reports/pdf"
+    - "configs"
+    - "tests"
+    - "scripts"
+
+  files:
+    - path: "main.py"
+      template: "python/data-mining/main.py"
+      type: "template"
+    
+    - path: "requirements.txt"
+      template: "python/data-mining/requirements.txt"
+      type: "template"
+    
+    - path: "README.md"
+      template: "python/data-mining/README.md"
+      type: "template"
+
+components:
+  analyzer:
+    template: "python/data-mining/components/analyzer.py"
+    path: "src/data_analysis/{{component_name|lower}}_analyzer.py"

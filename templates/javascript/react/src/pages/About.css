@@ -1,0 +1,40 @@
+.about-page {
+  padding: 2rem 0;
+}
+
+.about-content h1 {
+  text-align: center;
+  color: #343a40;
+  margin-bottom: 2rem;
+}
+
+.about-content .card {
+  margin-bottom: 2rem;
+}
+
+.about-content p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.tech-stack {
+  margin-top: 2rem;
+}
+
+.tech-stack h2 {
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.tech-stack ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tech-stack li {
+  background: #f8f9fa;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border-left: 4px solid #007bff;
+}

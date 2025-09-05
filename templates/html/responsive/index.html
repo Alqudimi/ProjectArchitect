@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع {{ project_name }} المتجاوب - تم إنشاؤه بواسطة Project Template Generator">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Bootstrap, responsive, موقع متجاوب">
+    <meta name="author" content="{{ project_name }}">
+    
+    <title>{{ project_name }} - موقع متجاوب</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-code-square me-2"></i>
+                {{ project_name }}
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">الميزات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">حول</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">الخدمات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">الأعمال</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">اتصل بنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center min-vh-100 pt-5">
+                <div class="col-lg-6">
+                    <div class="hero-content" data-aos="fade-up">
+                        <h1 class="display-4 fw-bold mb-4">مرحباً بك في {{ project_name }}</h1>
+                        <p class="lead mb-4">موقع ويب متجاوب ومتطور تم بناؤه باستخدام Bootstrap 5 وأحدث تقنيات الويب</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="#features" class="btn btn-light btn-lg">
+                                <i class="bi bi-arrow-down me-2"></i>
+                                اكتشف الميزات
+                            </a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-envelope me-2"></i>
+                                تواصل معنا
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="hero-placeholder">
+                            <i class="bi bi-laptop display-1"></i>
+                            <p class="mt-3">صورة توضيحية للموقع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold" data-aos="fade-up">الميزات الرئيسية</h2>
+                    <p class="lead text-muted" data-aos="fade-up" data-aos-delay="100">اكتشف ما يجعل موقعنا مميزاً</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-phone text-primary display-4"></i>
+                        </div>
+                        <h4>متجاوب بالكامل</h4>
+                        <p class="text-muted">يعمل بشكل مثالي على جميع الأجهزة من الهواتف إلى أجهزة الكمبيوتر</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-lightning text-primary display-4"></i>
+                        </div>
+                        <h4>سرعة فائقة</h4>
+                        <p class="text-muted">محسن للأداء والسرعة مع تحميل سريع للصفحات</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-shield-check text-primary display-4"></i>
+                        </div>
+                        <h4>أمان متقدم</h4>
+                        <p class="text-muted">بنية آمنة مع أفضل ممارسات الأمان السيبراني</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-palette text-primary display-4"></i>
+                        </div>
+                        <h4>تصميم حديث</h4>
+                        <p class="text-muted">واجهة مستخدم عصرية وجذابة مع تجربة مستخدم مميزة</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-gear text-primary display-4"></i>
+                        </div>
+                        <h4>سهولة التخصيص</h4>
+                        <p class="text-muted">قابل للتخصيص بسهولة حسب احتياجاتك ومتطلباتك</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-card h-100 p-4 text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-headset text-primary display-4"></i>
+                        </div>
+                        <h4>دعم متواصل</h4>
+                        <p class="text-muted">فريق دعم متاح للمساعدة وحل أي مشاكل قد تواجهها</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="display-5 fw-bold mb-4">حول {{ project_name }}</h2>
+                    <p class="lead">نحن فريق متخصص في تطوير مواقع الويب الحديثة والمتطورة باستخدام أحدث التقنيات.</p>
+                    <p>منذ تأسيسنا، نهدف إلى تقديم حلول تقنية مبتكرة تساعد عملائنا على تحقيق أهدافهم الرقمية. نؤمن بأن التكنولوجيا يجب أن تكون في خدمة الإنسان وتسهل حياته.</p>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="stat-item text-center">
+                                <h3 class="display-6 text-primary fw-bold">100+</h3>
+                                <p class="text-muted">مشروع مكتمل</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-item text-center">
+                                <h3 class="display-6 text-primary fw-bold">50+</h3>
+                                <p class="text-muted">عميل راضي</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-image text-center">
+                        <div class="about-placeholder">
+                            <i class="bi bi-people display-1 text-primary"></i>
+                            <p class="mt-3 text-muted">صورة الفريق</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold" data-aos="fade-up">خدماتنا</h2>
+                    <p class="lead text-muted" data-aos="fade-up" data-aos-delay="100">نقدم مجموعة شاملة من الخدمات التقنية</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h4>تطوير المواقع</h4>
+                        <p>تطوير مواقع ويب حديثة ومتجاوبة باستخدام أحدث التقنيات والأدوات</p>
+                        <a href="#" class="btn btn-outline-primary">اقرأ المزيد</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h4>تطبيقات الجوال</h4>
+                        <p>تطوير تطبيقات جوال أصلية ومتقدمة لنظامي iOS و Android</p>
+                        <a href="#" class="btn btn-outline-primary">اقرأ المزيد</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-brush"></i>
+                        </div>
+                        <h4>التصميم</h4>
+                        <p>تصميم واجهات مستخدم جذابة وتجربة مستخدم استثنائية</p>
+                        <a href="#" class="btn btn-outline-primary">اقرأ المزيد</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h4>التسويق الرقمي</h4>
+                        <p>استراتيجيات تسويق رقمي فعالة لنمو أعمالك على الإنترنت</p>
+                        <a href="#" class="btn btn-outline-primary">اقرأ المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold" data-aos="fade-up">أعمالنا</h2>
+                    <p class="lead text-muted" data-aos="fade-up" data-aos-delay="100">نماذج من أعمالنا المميزة</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="bi bi-image"></i>
+                                <p>مشروع 1</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>موقع تجارة إلكترونية</h5>
+                            <p class="text-muted">متجر إلكتروني متكامل مع نظام دفع آمن</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="bi bi-image"></i>
+                                <p>مشروع 2</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>تطبيق جوال</h5>
+                            <p class="text-muted">تطبيق توصيل طعام مع واجهة مستخدم حديثة</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="bi bi-image"></i>
+                                <p>مشروع 3</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>نظام إدارة</h5>
+                            <p class="text-muted">نظام إدارة شامل للشركات والمؤسسات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold" data-aos="fade-up">تواصل معنا</h2>
+                    <p class="lead text-muted" data-aos="fade-up" data-aos-delay="100">نحن هنا للإجابة على استفساراتك</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-md-4 text-center" data-aos="fade-up" data-aos-delay="100">
+                            <div class="contact-info-item">
+                                <i class="bi bi-geo-alt text-primary display-4 mb-3"></i>
+                                <h5>العنوان</h5>
+                                <p class="text-muted">الرياض، المملكة العربية السعودية</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-center" data-aos="fade-up" data-aos-delay="200">
+                            <div class="contact-info-item">
+                                <i class="bi bi-telephone text-primary display-4 mb-3"></i>
+                                <h5>الهاتف</h5>
+                                <p class="text-muted">+966 12 345 6789</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-center" data-aos="fade-up" data-aos-delay="300">
+                            <div class="contact-info-item">
+                                <i class="bi bi-envelope text-primary display-4 mb-3"></i>
+                                <h5>البريد الإلكتروني</h5>
+                                <p class="text-muted">info@{{ project_name|lower|replace(' ', '') }}.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-5" data-aos="fade-up" data-aos-delay="400">
+                        <form class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" name="name" placeholder="الاسم" required>
+                                        <label for="name">الاسم</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="البريد الإلكتروني" required>
+                                        <label for="email">البريد الإلكتروني</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="subject" name="subject" placeholder="الموضوع" required>
+                                        <label for="subject">الموضوع</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" id="message" name="message" placeholder="الرسالة" style="height: 120px" required></textarea>
+                                        <label for="message">الرسالة</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="bi bi-send me-2"></i>
+                                        إرسال الرسالة
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">{{ project_name }}</h5>
+                    <p class="text-muted">موقع ويب متجاوب ومتطور تم إنشاؤه باستخدام Project Template Generator مع Bootstrap 5.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="mb-3">روابط سريعة</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">الرئيسية</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none">حول</a></li>
+                        <li><a href="#services" class="text-muted text-decoration-none">الخدمات</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="mb-3">الخدمات</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">تطوير المواقع</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">تطبيقات الجوال</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">التصميم</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">التسويق الرقمي</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">ابق على تواصل</h6>
+                    <p class="text-muted mb-3">اشترك في نشرتنا البريدية للحصول على آخر الأخبار والتحديثات</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="البريد الإلكتروني">
+                        <button class="btn btn-primary" type="button">اشتراك</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 {{ project_name }}. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-muted mb-0">تم إنشاؤه بواسطة Project Template Generator</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="btn btn-primary btn-floating" id="backToTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

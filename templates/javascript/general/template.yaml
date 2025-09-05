@@ -1,0 +1,42 @@
+name: "javascript-general"
+version: "1.0.0"
+description: "قالب شامل لمشاريع JavaScript العامة"
+language: "javascript"
+framework: "general"
+
+structure:
+  directories:
+    - "src"
+    - "tests"
+    - "docs"
+    - "assets"
+
+  files:
+    - path: "package.json"
+      template: "javascript/general/package.json"
+      type: "template"
+    
+    - path: "index.js"
+      template: "javascript/general/index.js"
+      type: "template"
+      
+    - path: "src/main.js"
+      template: "javascript/general/src/main.js"
+      type: "template"
+    
+    - path: "README.md"
+      template: "javascript/general/README.md"
+      type: "template"
+      
+    - path: ".gitignore"
+      template: "javascript/general/gitignore"
+      type: "template"
+
+components:
+  module:
+    template: "javascript/general/components/module.js"
+    path: "src/{{component_name|lower}}.js"
+  
+  class:
+    template: "javascript/general/components/class.js"
+    path: "src/{{component_name|title}}.js"

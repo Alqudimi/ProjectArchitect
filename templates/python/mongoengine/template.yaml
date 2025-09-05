@@ -1,0 +1,66 @@
+name: "python-mongoengine"
+version: "1.0.0"
+description: "قالب شامل لمشاريع MongoDB مع MongoEngine"
+language: "python"
+framework: "mongoengine"
+
+structure:
+  directories:
+    - "src"
+    - "src/models"
+    - "src/services"
+    - "src/repositories"
+    - "src/utils"
+    - "src/database"
+    - "config"
+    - "tests"
+    - "scripts"
+    - "docs"
+
+  files:
+    - path: "main.py"
+      template: "python/mongoengine/main.py"
+      type: "template"
+    
+    - path: "database.py"
+      template: "python/mongoengine/database.py"
+      type: "template"
+    
+    - path: "requirements.txt"
+      template: "python/mongoengine/requirements.txt"
+      type: "template"
+    
+    - path: "config/mongodb.py"
+      template: "python/mongoengine/config/mongodb.py"
+      type: "template"
+    
+    - path: "src/__init__.py"
+      content: "# {{ project_name }} MongoDB Package\n__version__ = '1.0.0'\n"
+      type: "content"
+    
+    - path: ".env.example"
+      template: "python/mongoengine/env.example"
+      type: "template"
+    
+    - path: ".gitignore"
+      template: "python/common/gitignore"
+      type: "template"
+
+assets: []
+
+post_tasks:
+  - type: "gitinit"
+  - type: "create_venv"
+
+components:
+  model:
+    template: "python/mongoengine/components/model.py"
+    path: "src/models/{{component_name|lower}}.py"
+  
+  service:
+    template: "python/mongoengine/components/service.py"
+    path: "src/services/{{component_name|lower}}_service.py"
+  
+  repository:
+    template: "python/mongoengine/components/repository.py"
+    path: "src/repositories/{{component_name|lower}}_repository.py"

@@ -1,0 +1,42 @@
+name: "php-general"
+version: "1.0.0"
+description: "قالب شامل لمشاريع PHP العامة"
+language: "php"
+framework: "general"
+
+structure:
+  directories:
+    - "src"
+    - "tests"
+    - "docs"
+    - "config"
+
+  files:
+    - path: "composer.json"
+      template: "php/general/composer.json"
+      type: "template"
+    
+    - path: "index.php"
+      template: "php/general/index.php"
+      type: "template"
+      
+    - path: "src/App.php"
+      template: "php/general/src/App.php"
+      type: "template"
+    
+    - path: "README.md"
+      template: "php/general/README.md"
+      type: "template"
+      
+    - path: ".gitignore"
+      template: "php/general/gitignore"
+      type: "template"
+
+components:
+  class:
+    template: "php/general/components/class.php"
+    path: "src/{{component_name|title}}.php"
+  
+  interface:
+    template: "php/general/components/interface.php"
+    path: "src/Interfaces/{{component_name|title}}Interface.php"

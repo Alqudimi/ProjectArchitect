@@ -1,0 +1,49 @@
+name: "php-mvc"
+version: "1.0.0"
+description: "قالب شامل لتطبيقات PHP بنمط MVC"
+language: "php"
+framework: "mvc"
+
+structure:
+  directories:
+    - "src"
+    - "src/Controllers"
+    - "src/Models"
+    - "src/Views"
+    - "src/Core"
+    - "src/Middleware"
+    - "src/Services"
+    - "src/Utils"
+    - "public"
+    - "config"
+    - "storage"
+    - "storage/logs"
+    - "storage/cache"
+    - "tests"
+    - "docs"
+
+  files:
+    - path: "public/index.php"
+      template: "php/mvc/public/index.php"
+      type: "template"
+    
+    - path: "composer.json"
+      template: "php/mvc/composer.json"
+      type: "template"
+    
+    - path: "README.md"
+      template: "php/mvc/README.md"
+      type: "template"
+
+components:
+  controller:
+    template: "php/mvc/components/controller.php"
+    path: "src/Controllers/{{component_name|title}}Controller.php"
+  
+  model:
+    template: "php/mvc/components/model.php"
+    path: "src/Models/{{component_name|title}}.php"
+  
+  view:
+    template: "php/mvc/components/view.php"
+    path: "src/Views/{{component_name|lower}}/index.php"

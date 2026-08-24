@@ -390,34 +390,60 @@ class FileHandler:
             self.logger.error(f"خطأ في إنشاء الأرشيف: {str(e)}")
             return False
     
-    def extract_archive(self, archive_path: Union[str, Path], 
-                       destination: Union[str, Path]) -> bool:
-        """استخراج أرشيف مضغوط"""
+    @staticmethod
+    def _is_safe_archive_path(destination: Path, member_name: str) -> bool:
+        """تحقق من أن مسار عضو الأرشيف يبقى داخل مجلد الاستخراج."""
+        if not member_name or Path(member_name).is_absolute():
+            return False
+
+        destination = destination.resolve()
+        member_path = (destination / member_name).resolve()
+        try:
+            return os.path.commonpath((str(destination), str(member_path))) == str(destination)
+        except ValueError:
+            # Windows drives or other incompatible paths cannot be trusted.
+            return False
+
+    def extract_archive(self, archive_path: Union[str, Path],
+                        destination: Union[str, Path]) -> bool:
+        """استخراج أرشيف مضغوط مع منع الكتابة خارج مجلد الهدف."""
         try:
             archive_path = Path(archive_path)
             destination = Path(destination)
-            
+
             if not archive_path.exists():
                 raise FileNotFoundError(f"الأرشيف غير موجود: {archive_path}")
-            
-            # إنشاء مجلد الاستخراج
+
             destination.mkdir(parents=True, exist_ok=True)
-            
-            # تحديد نوع الأرشيف واستخراجه
+
             if archive_path.suffix.lower() == '.zip':
                 with zipfile.ZipFile(archive_path, 'r') as zipf:
+                    members = zipf.infolist()
+                    if any(
+                        not self._is_safe_archive_path(destination, member.filename)
+                        for member in members
+                    ):
+                        raise ValueError("الأرشيف يحتوي على مسار ملف غير آمن")
                     zipf.extractall(destination)
-            
+
             elif archive_path.suffix.lower() in ['.tar', '.gz', '.tgz']:
                 with tarfile.open(archive_path, 'r:*') as tarf:
+                    members = tarf.getmembers()
+                    if any(
+                        not self._is_safe_archive_path(destination, member.name)
+                        or member.issym()
+                        or member.islnk()
+                        for member in members
+                    ):
+                        raise ValueError("الأرشيف يحتوي على مسار أو رابط غير آمن")
                     tarf.extractall(destination)
-            
+
             else:
                 raise ValueError(f"صيغة أرشيف غير مدعومة: {archive_path.suffix}")
-            
+
             self.logger.info(f"تم استخراج الأرشيف إلى: {destination}")
             return True
-            
+
         except Exception as e:
             self.logger.error(f"خطأ في استخراج الأرشيف: {str(e)}")
             return False

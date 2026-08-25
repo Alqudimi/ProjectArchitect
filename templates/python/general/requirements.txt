@@ -1,0 +1,142 @@
+# متطلبات {{ project_name }}
+# تم إنشاؤه باستخدام Project Template Generator
+# التاريخ: {{ timestamp }}
+
+# المكتبات الأساسية
+requests>=2.31.0
+python-dotenv>=1.0.0
+click>=8.1.0
+colorama>=0.4.6
+
+# أدوات التطوير والاختبار
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.7.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# التوثيق
+sphinx>=7.1.0
+
+{% if framework == 'flask' %}
+# Flask والمكتبات المرتبطة
+flask>=2.3.3
+flask-sqlalchemy>=3.0.5
+flask-migrate>=4.0.5
+flask-wtf>=1.1.1
+flask-login>=0.6.2
+flask-mail>=0.9.1
+werkzeug>=2.3.7
+jinja2>=3.1.2
+wtforms>=3.0.1
+sqlalchemy>=2.0.20
+
+# قواعد البيانات
+psycopg2-binary>=2.9.7  # PostgreSQL
+pymongo>=4.5.0          # MongoDB
+redis>=4.6.0            # Redis
+
+# الأمان
+bcrypt>=4.0.1
+pyjwt>=2.8.0
+flask-security-too>=5.3.0
+{% elif framework == 'fastapi' %}
+# FastAPI والمكتبات المرتبطة
+fastapi>=0.103.0
+uvicorn[standard]>=0.23.2
+pydantic>=2.3.0
+sqlalchemy>=2.0.20
+alembic>=1.12.0
+python-multipart>=0.0.6
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# قواعد البيانات
+psycopg2-binary>=2.9.7  # PostgreSQL
+aiopg>=1.4.0           # Async PostgreSQL
+aiomysql>=0.2.0        # Async MySQL
+motor>=3.3.1           # Async MongoDB
+aioredis>=2.0.1        # Async Redis
+
+# HTTP والشبكات
+httpx>=0.24.1
+aiofiles>=23.2.1
+{% elif framework == 'ml' %}
+# مكتبات تعلم الآلة والذكاء الاصطناعي
+numpy>=1.24.4
+pandas>=2.1.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.2
+seaborn>=0.12.2
+plotly>=5.15.0
+jupyter>=1.0.0
+ipython>=8.14.0
+
+# التعلم العميق
+tensorflow>=2.13.0
+torch>=2.0.1
+torchvision>=0.15.2
+keras>=2.13.1
+
+# معالجة البيانات
+openpyxl>=3.1.2
+xlrd>=2.0.1
+beautifulsoup4>=4.12.2
+
+# التصور المتقدم
+bokeh>=3.2.2
+altair>=5.1.0
+{% elif framework == 'data-mining' %}
+# مكتبات تنقيب البيانات والتحليل
+numpy>=1.24.4
+pandas>=2.1.0
+scipy>=1.11.2
+matplotlib>=3.7.2
+seaborn>=0.12.2
+plotly>=5.15.0
+
+# تنقيب البيانات
+scikit-learn>=1.3.0
+xgboost>=1.7.6
+lightgbm>=4.0.0
+catboost>=1.2
+
+# معالجة النصوص
+nltk>=3.8.1
+spacy>=3.6.1
+textblob>=0.17.1
+gensim>=4.3.2
+
+# قواعد البيانات والتخزين
+sqlalchemy>=2.0.20
+pymongo>=4.5.0
+redis>=4.6.0
+
+# أدوات إضافية
+jupyter>=1.0.0
+ipython>=8.14.0
+beautifulsoup4>=4.12.2
+selenium>=4.11.2
+{% else %}
+# مكتبات عامة مفيدة
+urllib3>=2.0.4
+python-dateutil>=2.8.2
+psutil>=5.9.5
+tqdm>=4.66.1
+{% endif %}
+
+# أدوات إنتاجية إضافية
+rich>=13.5.2           # واجهة طرفية جميلة
+tabulate>=0.9.0        # تنسيق الجداول
+python-magic>=0.4.27   # تحديد أنواع الملفات
+chardet>=5.2.0         # كشف ترميز النصوص
+watchdog>=3.0.0        # مراقبة تغييرات الملفات
+gitpython>=3.1.32      # التكامل مع Git
+
+# أدوات التشفير والأمان
+cryptography>=41.0.3
+keyring>=24.2.0
+
+# متطلبات إضافية للبيئات المختلفة
+# للإضافة حسب الحاجة
